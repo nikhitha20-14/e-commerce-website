@@ -1,0 +1,238 @@
+.newsletter-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+    background-color: #fff;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  
+  .newsletter-content-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    max-width: 1200px;
+    gap: 30px;
+  }
+  
+  .newsletter-model-image {
+    max-width: 250px;
+    height: auto;
+    object-fit: contain;
+  }
+  
+  .newsletter-block {
+    background-color: #ffffff;
+    padding: 40px 50px;
+    border-radius: 8px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.07);
+    text-align: center;
+    max-width: 500px;
+    flex-grow: 1;
+  }
+  
+  .newsletter-title {
+    font-size: 2rem;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 15px;
+    font-family: Georgia, "Times New Roman", Times, serif;
+  }
+  
+  .newsletter-subtitle {
+    font-size: 0.9rem;
+    color: #777;
+    line-height: 1.6;
+    margin: 0 auto 25px auto;
+    max-width: 400px;
+  }
+  
+  .newsletter-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .newsletter-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    box-sizing: border-box;
+  }
+  
+  .newsletter-input:focus {
+    outline: none;
+    border-color: #aaa;
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+  }
+  
+  .newsletter-button {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .newsletter-button:hover {
+    background-color: #333;
+  }
+  
+  .newsletter-footer {
+    border-top: 1px solid #e7e7e7;
+    margin-top: 60px;
+    padding-top: 30px;
+    width: 100%;
+    max-width: 1000px;
+    text-align: center;
+  }
+  
+  .newsletter-fasco-logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  
+  .newsletter-footer-links-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .newsletter-footer-link {
+    font-size: 0.85rem;
+    color: #555;
+    text-decoration: none;
+  }
+  
+  .newsletter-footer-link:hover {
+    color: #000;
+    text-decoration: underline;
+  }
+  
+  .newsletter-copyright {
+    font-size: 0.8rem;
+    color: #888;
+  }
+  
+  @media (max-width: 992px) {
+    .newsletter-content-wrapper {
+      flex-direction: column; 
+      gap: 40px;
+    }
+  
+    .newsletter-model-image {
+      max-width: 200px; 
+    }
+  
+    .newsletter-content-wrapper img:first-of-type {
+      order: 1;
+    }
+    .newsletter-block {
+      order: 2;
+      width: 100%;
+      max-width: 600px; 
+      padding: 30px;
+    }
+    .newsletter-content-wrapper img:last-of-type {
+      order: 3;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .newsletter-section {
+      padding: 40px 15px;
+    }
+  
+    .newsletter-title {
+      font-size: 1.8rem;
+    }
+  
+    .newsletter-subtitle {
+      font-size: 0.85rem;
+    }
+  
+    .newsletter-block {
+      padding: 25px 20px;
+    }
+  
+    .newsletter-model-image {
+       display: none; 
+       max-width: 150px;
+    }
+  
+    .newsletter-footer-links-container {
+      gap: 15px;
+      flex-direction: column; 
+    }
+    .newsletter-footer {
+      margin-top: 40px;
+      padding-top: 20px;
+    }
+  }
+  .site-footer {
+    background-color: #ffffff;
+    border-top: 1px solid #eeeeee;
+    padding: 40px 60px; 
+    color: #3A3A3A;
+    font-family: Arial, sans-serif;
+    margin-top: 60px; 
+  }
+  
+  .footer-content-wrapper {
+    max-width: 1200px; 
+    margin: 0 auto; 
+  }
+  
+  .footer-upper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px; 
+  }
+  
+  .footer-logo {
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+    font-size: 38px;
+    color: #3A3A3A;
+    font-weight: normal;
+  }
+  
+  .footer-nav {
+    display: flex;
+    gap: 35px; 
+  }
+  
+  .footer-nav-link {
+    text-decoration: none;
+    color: #3A3A3A;
+    font-size: 17px;
+  }
+  
+  .footer-nav-link:hover {
+    text-decoration: underline;
+  }
+  
+  .footer-lower {
+    text-align: center;
+  }
+  
+  .footer-copyright {
+    font-size: 13px;
+    color: #7F7F7F; 
+    margin: 0; 
+  }
+  

@@ -1,0 +1,201 @@
+.testimonial-navigation-external {
+  display: flex;             
+  justify-content: center;   
+  align-items: center;       
+  gap: 15px;                
+  margin-top: 25px;          
+}
+
+.custom-testimonial-arrow {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  color: #555;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 0;
+}
+
+.custom-testimonial-arrow svg {
+  width: 16px;
+  height: 16px;
+}
+
+.custom-testimonial-arrow:hover {
+  background-color: #f7f7f7;
+  color: #333;
+  border-color: #ccc;
+}
+
+.custom-testimonial-arrow:active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.testimonials-section-wrapper {
+    position: relative; 
+  }
+  
+  .testimonials-slider-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0; 
+  }
+  
+  .testimonial-slide-item {
+    padding: 0 15px; 
+    box-sizing: border-box;
+    outline: none; 
+  }
+  
+  .testimonial-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    display: flex !important; 
+    flex-direction: row;
+    padding: 30px;
+    min-height: 300px;
+    opacity: 0.6;
+    transform: scale(0.9);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    overflow: hidden; 
+  }
+  
+  .slick-center .testimonial-card {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  }
+  
+  .testimonial-card-image-container {
+    flex: 0 0 120px; 
+    margin-right: 25px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+  }
+  
+  .testimonial-avatar {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px; 
+    border: 3px solid #eee;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  .testimonial-card-content {
+    flex-grow: 1;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .testimonial-quote {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    font-style: italic;
+    flex-grow: 1; 
+  }
+  
+  .testimonial-divider {
+    border: 0;
+    height: 1px;
+    background-color: #e0e0e0;
+    margin: 15px 0;
+    width: 60px; 
+  }
+  
+  .testimonial-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 3px;
+  }
+  
+  .testimonial-role {
+    font-size: 0.85rem;
+    color: #777;
+    text-transform: capitalize;
+  }
+  
+  .custom-testimonial-arrow {
+    width: 40px;
+    height: 40px;
+    background-color: #fff;
+    border-radius: 50%;
+    display: flex !important; 
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    color: #555; 
+  }
+  
+  .custom-testimonial-arrow:hover {
+    background-color: #f0f0f0;
+    color: #000;
+  }
+  
+  .custom-testimonial-arrow svg {
+    width: 18px;
+    height: 18px;
+  }
+  
+ 
+  .custom-testimonial-prev {
+    left: -50px; 
+  }
+  .slick-prev:before {
+    content: '' !important; 
+  }
+  
+  
+  .custom-testimonial-next {
+    right: -50px;
+  }
+  .slick-next:before {
+    content: '' !important;
+  }
+
+  @media (max-width: 768px) {
+    .custom-testimonial-prev {
+      left: 10px;
+    }
+    .custom-testimonial-next {
+      right: 10px;
+    }
+    .testimonial-card {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+    .testimonial-card-image-container {
+      margin-right: 0;
+      margin-bottom: 15px;
+      flex-basis: auto; 
+    }
+    .testimonial-avatar {
+      width: 80px;
+      height: 80px;
+    }
+    .testimonial-card-content {
+      text-align: center;
+      align-items: center;
+    }
+    .testimonial-divider {
+      margin: 15px auto;
+    }
+  }
