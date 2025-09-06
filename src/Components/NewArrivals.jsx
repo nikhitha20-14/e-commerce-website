@@ -78,7 +78,7 @@ const initialProducts = [
    {
     id: 'p7',
     category: "Men's Fashion",
-    imageUrl: 'public/NewArrivals/CoolMenShirt.webp',
+    imageUrl: '../public/NewArrivals/CoolMenShirt.webp',
     alt: 'Men Shirt',
     name: 'Cool Men Shirt',
     brand: 'Brand X',

@@ -1,16 +1,14 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
+
 import '../styles/ShopPage.css';
 
 function ShopPage() {
-  const navigateToShop = (event) => {
-    event.preventDefault();
-    alert('Navigating to Shop page...');
-    console.log('User clicked Shop: Redirecting to /shop');
-  };
+  const navigate = useNavigate();
 
   const handleShopNowClick = () => {
-    alert('Shop Now button clicked! Navigating to main collection...');
-    console.log('User clicked Shop Now');
+    console.log('User clicked Shop Now: Redirecting to /products');
+    navigate('/products');
   };
 
   return (
@@ -26,45 +24,13 @@ function ShopPage() {
       paddingBottom: '50px',
       position: 'relative',
     }}>
-
       <div style={{
         width: '100%',
         maxWidth: '1200px',
         boxShadow: '0 4px 12px rgba(0,0,0,0.08)',
         backgroundColor: '#fff',
       }}>
-        <header style={{
-          display: 'flex',
-          justifyContent: 'space-between',
-          alignItems: 'center',
-          padding: '25px 40px',
-          borderBottom: '1px solid #f0f0f0'
-        }}>
-          <div style={{ fontSize: '32px', fontWeight: '600', letterSpacing: '0.5px', color: '#222' }}>
-            FASCO
-          </div>
-          <nav style={{ display: 'flex', alignItems: 'center', gap: '28px' }}>
-            <a href="#home" style={{ textDecoration: 'none', color: '#555', fontSize: '14px', fontWeight: '500' }}>Home</a>
-            <a href="#deals" style={{ textDecoration: 'none', color: '#555', fontSize: '14px', fontWeight: '500' }}>Deals</a>
-            <a href="#new-arrivals" style={{ textDecoration: 'none', color: '#555', fontSize: '14px', fontWeight: '500' }}>New Arrivals</a>
-            <a href="#packages" style={{ textDecoration: 'none', color: '#555', fontSize: '14px', fontWeight: '500' }}>Packages</a>
-          
-            <a href="#signin" style={{ textDecoration: 'none', color: '#555', fontSize: '14px', fontWeight: '500' }}>Sign in</a>
-            <button style={{
-              backgroundColor: '#000',
-              color: 'white',
-              padding: '10px 20px',
-              border: 'none',
-              borderRadius: '6px',
-              cursor: 'pointer',
-              fontSize: '14px',
-              fontWeight: '500'
-            }}>
-              Sign Up
-            </button>
-          </nav>
-        </header>
-
+        
         <main style={{ padding: '30px 0px' }}>
           <div style={{ display: 'flex', gap: '0px', alignItems: 'stretch' }}>
             <div style={{
@@ -79,7 +45,7 @@ function ShopPage() {
               <img
                 src="/Shop/model-boy-sitting.png"
                 alt="Model in casual wear sitting on a box"
-                style={{ maxWidth: '100%', maxHeight: '100%', objectFit: 'contain' }} // Added styles for better image fitting
+                style={{ maxWidth: '100%', maxHeight: '100%', objectFit: 'contain' }}
               />
             </div>
             <div style={{
@@ -139,6 +105,7 @@ function ShopPage() {
                 >
                   SHOP NOW
                 </button>
+                
                 <div className="image-wrapper" style={{ marginTop: '30px' }}>
                   <img
                     src="/Shop/sale-bottom-models.png"
@@ -237,5 +204,7 @@ function ShopPage() {
     </div>
   );
 }
+
+
 
 export default ShopPage;

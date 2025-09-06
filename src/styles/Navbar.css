@@ -1,0 +1,83 @@
+/* General body styling for context */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  margin: 0;
+  background-color: #fff;
+}
+
+/* Main navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #eaeaea;
+}
+
+/* Logo styling */
+.navbar-logo a {
+  text-decoration: none;
+  color: #333;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 2.5rem; /* Increased size for emphasis */
+  font-weight: normal;
+  letter-spacing: 2px;
+}
+
+/* Navigation links container */
+.navbar-links ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 30px; /* Space between links */
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #555;
+  font-size: 1rem;
+  padding: 5px 0;
+  transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: #000;
+}
+
+/* Authentication section (Sign in / Sign up) */
+.navbar-auth {
+  display: flex;
+  align-items: center;
+  gap: 25px; /* Space between sign in and sign up */
+}
+
+.signin-link {
+  text-decoration: none;
+  color: #555;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.signin-link:hover {
+  color: #000;
+}
+
+/* Sign up button styling */
+.signup-button {
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #000000;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.signup-button:hover {
+  background-color: #333;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
